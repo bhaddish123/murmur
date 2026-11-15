@@ -1,0 +1,12 @@
+mlx-whisper
+parakeet-mlx
+silero-vad
+mlx-lm
+sounddevice
+numpy
+pynput
+rumps
+pyobjc-framework-Cocoa
+pyobjc-framework-ApplicationServices
+transformers
+sentencepiece

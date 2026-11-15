@@ -1,0 +1,11 @@
+{
+  "words": [
+    "GitHub",
+    "Murmur"
+  ],
+  "replace": {
+    "get hub": "GitHub",
+    "chat gpt": "ChatGPT",
+    "murmur": "Murmur"
+  }
+}

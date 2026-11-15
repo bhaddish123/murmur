@@ -1,0 +1,20 @@
+# private: dictations and reviews of them
+history.jsonl
+history.tmp
+reports/
+checks/
+.murmur.lock
+# environments and builds
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+dist-py2app/
+build/
+build-py2app/
+.DS_Store
+.nightly_last_run
+
+# generated from your personal dictionary.json by iphone/make_shortcut.py
+iphone/Murmur.shortcut

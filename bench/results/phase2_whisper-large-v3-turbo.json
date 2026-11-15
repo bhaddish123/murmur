@@ -1,0 +1,159 @@
+{
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "load_ms": 5193.5704160132445,
+  "clips": {
+    "short_3s": {
+      "audio_s": 2.83,
+      "batch": {
+        "asr_ms": {
+          "p50": 2598.844583000755,
+          "p95": 2742.3374580102973,
+          "min": 1991.6692500119098,
+          "max": 2742.3374580102973
+        },
+        "after_release_ms": {
+          "p50": 2648.9207709935727,
+          "p95": 2792.4132080050185,
+          "min": 2042.3792080080602,
+          "max": 2792.4132080050185
+        },
+        "polish_ms": {
+          "p50": 0.00016701233107596636,
+          "p95": 0.0002500019036233425,
+          "min": 8.399365469813347e-05,
+          "max": 0.0002500019036233425
+        },
+        "wer": 0.0,
+        "text": "Send the weekly report to Andrew before lunch please.",
+        "early_chunks": 0
+      },
+      "stream": {
+        "asr_ms": {
+          "p50": 2761.1394790001214,
+          "p95": 2981.8732909916434,
+          "min": 2547.2353330114856,
+          "max": 2981.8732909916434
+        },
+        "after_release_ms": {
+          "p50": 2811.211770994123,
+          "p95": 3031.947374995798,
+          "min": 2597.300083009759,
+          "max": 3031.947374995798
+        },
+        "polish_ms": {
+          "p50": 0.00018750142771750689,
+          "p95": 0.00033300602808594704,
+          "min": 8.297502063214779e-05,
+          "max": 0.00033300602808594704
+        },
+        "wer": 0.0,
+        "text": "Send the weekly report to Andrew before lunch please.",
+        "early_chunks": 0
+      }
+    },
+    "medium_10s": {
+      "audio_s": 9.27,
+      "batch": {
+        "asr_ms": {
+          "p50": 3318.5083544958616,
+          "p95": 3489.1445839894004,
+          "min": 3195.5387910129502,
+          "max": 3489.1445839894004
+        },
+        "after_release_ms": {
+          "p50": 3368.6941879976075,
+          "p95": 3539.353749988368,
+          "min": 3245.7036659878213,
+          "max": 3539.353749988368
+        },
+        "polish_ms": {
+          "p50": 0.00024998735170811415,
+          "p95": 0.00029199873097240925,
+          "min": 0.00012500095181167126,
+          "max": 0.00029199873097240925
+        },
+        "wer": 0.0,
+        "text": "I looked at the AppSec findings this morning. Two of them are real, and I think we should push the fix today, before anyone else touches the login code or the GitHub workflow.",
+        "early_chunks": 0
+      },
+      "stream": {
+        "asr_ms": {
+          "p50": 2999.7633330058306,
+          "p95": 3129.3220829975326,
+          "min": 2781.0185839771293,
+          "max": 3129.3220829975326
+        },
+        "after_release_ms": {
+          "p50": 3049.9957705149427,
+          "p95": 3179.5619169832207,
+          "min": 2831.2109169899486,
+          "max": 3179.5619169832207
+        },
+        "polish_ms": {
+          "p50": 0.000229512806981802,
+          "p95": 0.0004169996827840805,
+          "min": 4.1996827349066734e-05,
+          "max": 0.0004169996827840805
+        },
+        "wer": 0.0,
+        "text": "I looked at the AppSec findings this morning. Two of them are real, and I think we should push the fix today. Before anyone else touches the login code or the GitHub workflow.",
+        "early_chunks": 1
+      }
+    },
+    "long_30s": {
+      "audio_s": 30.86,
+      "batch": {
+        "asr_ms": {
+          "p50": 6773.792125008185,
+          "p95": 7064.983374992153,
+          "min": 6673.707749985624,
+          "max": 7064.983374992153
+        },
+        "after_release_ms": {
+          "p50": 6824.268707988085,
+          "p95": 7115.398749982705,
+          "min": 6724.072833004175,
+          "max": 7115.398749982705
+        },
+        "polish_ms": {
+          "p50": 0.0002500019036233425,
+          "p95": 0.00037497375160455704,
+          "min": 0.00020899460650980473,
+          "max": 0.00037497375160455704
+        },
+        "wer": 0.0,
+        "text": "Quick update on the project. The Dictation app now runs fully on my laptop, with no account and no monthly cost. The biggest problem right now is speed, because nothing is transcribed until I let go of the key. Next week I want to measure every stage of the pipeline, find out where the time goes, and then try a faster speech model. If that works, the text should appear almost as soon as I stop talking, which is what makes these tools feel good to use every day. After that, I will clean up the clipboard handling, so images are never lost.",
+        "early_chunks": 0
+      },
+      "stream": {
+        "asr_ms": {
+          "p50": 2837.771291990066,
+          "p95": 3269.07220899011,
+          "min": 2666.3849579927046,
+          "max": 3269.07220899011
+        },
+        "after_release_ms": {
+          "p50": 2888.2081460003974,
+          "p95": 3319.574834004743,
+          "min": 2716.916666988982,
+          "max": 3319.574834004743
+        },
+        "polish_ms": {
+          "p50": 0.00029199873097240925,
+          "p95": 0.00045899651013314724,
+          "min": 0.00020800507627427578,
+          "max": 0.00045899651013314724
+        },
+        "wer": 0.0,
+        "text": "Quick update on the project. The Dictation app now runs fully on my laptop, with no account and no monthly cost. The biggest problem right now is speed. Because nothing is transcribed until I let go of the key. Next week I want to measure every stage of the pipeline. Find out where the time goes, and then try a faster speech model. If that works, the text should appear almost as soon as I stop talking, which is what makes these tools feel good to use every day. After that, I will clean up the clipboard handling, so images are never lost.",
+        "early_chunks": 3
+      }
+    }
+  },
+  "silence_probe": {
+    "silence 1.0s": "",
+    "silence 3.0s": "",
+    "room noise 2.0s": "",
+    "loud noise 2.0s": ""
+  }
+}

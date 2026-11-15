@@ -1,0 +1,90 @@
+{
+  "model": "mlx-community/parakeet-tdt-0.6b-v2",
+  "load_ms": 3302.555583009962,
+  "clips": {
+    "short_3s": {
+      "audio_s": 2.83,
+      "stream": {
+        "asr_ms": {
+          "p50": 353.925250004977,
+          "p95": 426.64970899932086,
+          "min": 331.2954169814475,
+          "max": 426.64970899932086
+        },
+        "after_release_ms": {
+          "p50": 828.4631670219824,
+          "p95": 892.6840839965735,
+          "min": 802.9039579967503,
+          "max": 892.6840839965735
+        },
+        "polish_ms": {
+          "p50": 416.90770801506005,
+          "p95": 424.46754200500436,
+          "min": 415.19545900519006,
+          "max": 424.46754200500436
+        },
+        "wer": 0.0,
+        "text": "Send the weekly report to Andrew before lunch, please.",
+        "early_chunks": 0
+      }
+    },
+    "medium_10s": {
+      "audio_s": 9.27,
+      "stream": {
+        "asr_ms": {
+          "p50": 457.1752499905415,
+          "p95": 542.8305829991587,
+          "min": 401.9906669855118,
+          "max": 542.8305829991587
+        },
+        "after_release_ms": {
+          "p50": 922.9908329842146,
+          "p95": 1008.9209580153693,
+          "min": 868.1209999893326,
+          "max": 1008.9209580153693
+        },
+        "polish_ms": {
+          "p50": 415.9635829855688,
+          "p95": 423.17479199846275,
+          "min": 414.7906669822987,
+          "max": 423.17479199846275
+        },
+        "wer": 0.0,
+        "text": "I looked at the AppSec findings this morning. Two of them are real. And I think we should push the fix today. Before anyone else touches the login code or the GitHub workflow.",
+        "early_chunks": 1
+      }
+    },
+    "long_30s": {
+      "audio_s": 30.86,
+      "stream": {
+        "asr_ms": {
+          "p50": 399.38354201149195,
+          "p95": 437.66650001634844,
+          "min": 355.38316701422445,
+          "max": 437.66650001634844
+        },
+        "after_release_ms": {
+          "p50": 864.2618339916226,
+          "p95": 903.9844170154538,
+          "min": 818.6342500091996,
+          "max": 903.9844170154538
+        },
+        "polish_ms": {
+          "p50": 414.37724998104386,
+          "p95": 415.87445899494924,
+          "min": 412.48724999604747,
+          "max": 415.87445899494924
+        },
+        "wer": 0.0,
+        "text": "Quick update on the project. The dictation app now runs fully on my laptop, with no account and no monthly cost. The biggest problem right now is speed. Because nothing is transcribed until I let go of the key. Next week I want to measure every stage of the pipeline. Find out where the time goes, and then try a faster speech model. If that works, the text should appear almost as soon as I stop talking, which is what makes these tools feel good to use every day. After that, I will clean up the clipboard handling, so images are never lost.",
+        "early_chunks": 3
+      }
+    }
+  },
+  "silence_probe": {
+    "silence 1.0s": "",
+    "silence 3.0s": "",
+    "room noise 2.0s": "",
+    "loud noise 2.0s": ""
+  }
+}

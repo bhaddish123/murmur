@@ -1,0 +1,7 @@
+Murmur.xcodeproj/
+build/
+Resources/
+App/Info.plist
+App/Murmur.entitlements
+Keyboard/Info.plist
+Keyboard/MurmurKeyboard.entitlements

@@ -1,0 +1,135 @@
+{
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "runs": 10,
+  "polish": false,
+  "results": {
+    "short_3s": {
+      "audio_s": 2.83,
+      "stages_ms": {
+        "audio": {
+          "p50": 0.3181455103913322,
+          "p95": 1.5138329763431102,
+          "min": 0.21416600793600082,
+          "max": 1.5138329763431102
+        },
+        "asr": {
+          "p50": 1263.006438006414,
+          "p95": 1289.4382090016734,
+          "min": 1250.6819999834988,
+          "max": 1289.4382090016734
+        },
+        "cleanup": {
+          "p50": 0.0730835017748177,
+          "p95": 1.4913330087438226,
+          "min": 0.05358399357646704,
+          "max": 1.4913330087438226
+        },
+        "polish": {
+          "p50": 0.00016650301404297352,
+          "p95": 0.00037500285543501377,
+          "min": 8.300412446260452e-05,
+          "max": 0.00037500285543501377
+        },
+        "est_after_release": {
+          "p50": 1313.4695209853817,
+          "p95": 1339.7173329838552,
+          "min": 1300.9915420087054,
+          "max": 1339.7173329838552
+        }
+      },
+      "wer": 0.0,
+      "raw": " Send the weekly report to Andrew before lunch please.",
+      "text": "Send the weekly report to Andrew before lunch please."
+    },
+    "medium_10s": {
+      "audio_s": 9.27,
+      "stages_ms": {
+        "audio": {
+          "p50": 0.47695799730718136,
+          "p95": 1.3677499955520034,
+          "min": 0.25779198040254414,
+          "max": 1.3677499955520034
+        },
+        "asr": {
+          "p50": 1480.7749165047426,
+          "p95": 1530.7380000012927,
+          "min": 1459.802708006464,
+          "max": 1530.7380000012927
+        },
+        "cleanup": {
+          "p50": 0.15312500181607902,
+          "p95": 0.207042001420632,
+          "min": 0.07916698814369738,
+          "max": 0.207042001420632
+        },
+        "polish": {
+          "p50": 0.00014549004845321178,
+          "p95": 0.00020899460650980473,
+          "min": 4.202593117952347e-05,
+          "max": 0.00020899460650980473
+        },
+        "est_after_release": {
+          "p50": 1531.4321875019232,
+          "p95": 1581.3818329887,
+          "min": 1510.1616250001825,
+          "max": 1581.3818329887
+        }
+      },
+      "wer": 0.0,
+      "raw": " I looked at the AppSec findings this morning. Two of them are real, and I think we should push the fix today, before anyone else touches the login code or the GitHub workflow.",
+      "text": "I looked at the AppSec findings this morning. Two of them are real, and I think we should push the fix today, before anyone else touches the login code or the GitHub workflow."
+    },
+    "long_30s": {
+      "audio_s": 30.86,
+      "stages_ms": {
+        "audio": {
+          "p50": 1.3729375059483573,
+          "p95": 32.474915991770104,
+          "min": 0.6175419839564711,
+          "max": 32.474915991770104
+        },
+        "asr": {
+          "p50": 3220.3083749918733,
+          "p95": 3755.5718749936204,
+          "min": 3146.5353749808855,
+          "max": 3755.5718749936204
+        },
+        "cleanup": {
+          "p50": 0.26097950467374176,
+          "p95": 0.5218750156927854,
+          "min": 0.17029201262630522,
+          "max": 0.5218750156927854
+        },
+        "polish": {
+          "p50": 0.00012500095181167126,
+          "p95": 0.0004580069798976183,
+          "min": 8.297502063214779e-05,
+          "max": 0.0004580069798976183
+        },
+        "est_after_release": {
+          "p50": 3282.692874982604,
+          "p95": 3806.7860420094803,
+          "min": 3197.5130830076523,
+          "max": 3806.7860420094803
+        }
+      },
+      "wer": 0.0,
+      "raw": " Quick update on the project. The Dictation app now runs fully on my laptop, with no account and no monthly cost. The biggest problem right now is speed, because nothing is transcribed until I let go of the key. Next week I want to measure every stage of the pipeline, find out where the time goes, and then try a faster speech model. If that works, the text should appear almost as soon as I stop talking, which is what makes these tools feel good to use every day. After that, I will clean up the clipboard handling, so images are never lost.",
+      "text": "Quick update on the project. The Dictation app now runs fully on my laptop, with no account and no monthly cost. The biggest problem right now is speed, because nothing is transcribed until I let go of the key. Next week I want to measure every stage of the pipeline, find out where the time goes, and then try a faster speech model. If that works, the text should appear almost as soon as I stop talking, which is what makes these tools feel good to use every day. After that, I will clean up the clipboard handling, so images are never lost."
+    },
+    "silence_probe": {
+      "silence 1.0s": {
+        "raw": " Thank you.",
+        "text": "Thank you."
+      },
+      "silence 3.0s": {
+        "raw": " Thank you",
+        "text": "Thank you"
+      },
+      "room noise 2.0s": {
+        "raw": " Thank you.",
+        "text": "Thank you."
+      }
+    }
+  }
+}

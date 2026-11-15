@@ -1,0 +1,5 @@
+{
+  "short_3s": "Send the weekly report to Andrew before lunch, please.",
+  "medium_10s": "I looked at the AppSec findings this morning. Two of them are real, and I think we should push the fix today, before anyone else touches the login code or the GitHub workflow.",
+  "long_30s": "Quick update on the project. The dictation app now runs fully on my laptop, with no account and no monthly cost. The biggest problem right now is speed, because nothing is transcribed until I let go of the key. Next week I want to measure every stage of the pipeline, find out where the time goes, and then try a faster speech model. If that works, the text should appear almost as soon as I stop talking, which is what makes these tools feel good to use every day. After that, I will clean up the clipboard handling, so images are never lost."
+}
