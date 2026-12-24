@@ -3,6 +3,11 @@
 Hold **Left Control**, talk, let go. The cleaned-up text appears wherever your cursor is.
 Everything runs on your Mac. No account, no API key, no cost.
 
+## Results & Testing
+
+- Cut response latency from 1.58 s to 0.45 s (72%) by profiling first (speech recognition was 97% of latency), swapping to a faster model (NVIDIA Parakeet / Apple MLX), and transcribing during natural pauses — $0 cost, 100% local on macOS.
+- Grew the automated test suite from 0 to 949 tests (pytest); fixed 9 daily-use bugs, each backed by a regression test.
+
 ## Setup (once)
 
 ```bash
